@@ -1,0 +1,31 @@
+/* Indigo Thread page shell: warm paper backdrop, centred stage, quiet hint line. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: #2b2118;
+  background-image: radial-gradient(circle at 50% 38%, #4a3826 0%, #2b2118 68%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+}
+#game {
+  width: min(1280px, 98vw);
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 3px #17100a;
+  background: #f4ead2;
+}
+#hint {
+  color: #d8c49a;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
